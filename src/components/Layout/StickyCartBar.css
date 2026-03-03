@@ -1,0 +1,54 @@
+.sticky-cart-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: var(--spacing-md);
+    box-shadow: 0 -4px 10px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 900;
+    animation: slideUp 0.3s ease;
+}
+
+.sticky-cart-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.sticky-cart-count {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+.sticky-cart-total {
+    font-weight: 700;
+    font-size: 1.1rem;
+    color: var(--text-main);
+}
+
+.sticky-checkout-btn {
+    padding: var(--spacing-sm) var(--spacing-xl);
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+@media (min-width: 768px) {
+    .sticky-cart-bar {
+        display: none;
+    }
+}

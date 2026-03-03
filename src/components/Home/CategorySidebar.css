@@ -1,0 +1,84 @@
+.category-sidebar {
+    width: 200px;
+    background: transparent;
+    padding: 20px 0;
+    border: none;
+    height: auto;
+    position: sticky;
+    top: 100px;
+    /* Sticks below header */
+    flex-shrink: 0;
+    z-index: 10;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+}
+
+.sidebar-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid #eee;
+    color: #444;
+}
+
+.sidebar-list {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.sidebar-item {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    padding: 10px 12px 10px 20px;
+    /* Increased left padding */
+    border: none;
+    background: transparent;
+    border-radius: 0 12px 12px 0;
+    /* Rounded only on right */
+    cursor: pointer;
+    text-align: left;
+    transition: all 0.2s ease;
+    color: #666;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.sidebar-item:hover {
+    background: rgba(255, 71, 87, 0.1);
+    color: #ff4757;
+    transform: translateX(3px);
+}
+
+.sidebar-item.active {
+    background: linear-gradient(45deg, #ff4757, #ff6b81);
+    color: white;
+    box-shadow: 0 4px 10px rgba(255, 71, 87, 0.2);
+}
+
+.sidebar-icon {
+    font-size: 1.1rem;
+    margin-right: 10px;
+}
+
+.sidebar-text {
+    font-weight: 500;
+}
+
+/* Scrollbar styling for webkit */
+.category-sidebar::-webkit-scrollbar {
+    width: 4px;
+}
+
+.category-sidebar::-webkit-scrollbar-thumb {
+    background: #ddd;
+    border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+    .category-sidebar {
+        display: none;
+    }
+}

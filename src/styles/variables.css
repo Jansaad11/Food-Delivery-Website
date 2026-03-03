@@ -1,0 +1,45 @@
+:root {
+  /* Brand Colors */
+  --primary-color: #d70f64; /* Foodpanda pink */
+  --primary-hover: #b40a50;
+  --secondary-color: #333333;
+  --accent-color: #00a5cf;
+
+  /* Background Colors */
+  --bg-body: #f7f7f7;
+  --bg-white: #ffffff;
+  --bg-card: #ffffff;
+  --bg-light: #f4f4f4;
+
+  /* Text Colors */
+  --text-main: #2b2b2b;
+  --text-light: #707070;
+  --text-white: #ffffff;
+
+  /* Spacing */
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-2xl: 48px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 8px rgba(0,0,0,0.08);
+  --shadow-lg: 0 8px 16px rgba(0,0,0,0.1);
+  --shadow-hover: 0 10px 20px rgba(0,0,0,0.12);
+
+  /* Border Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+
+  /* Typography */
+  --font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
